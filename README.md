@@ -288,16 +288,8 @@ Before compiling, confirm that the GPIO pin definitions in `lcd_defines.h` and `
 ## 12. Repository Structure
 
 ```text
-Smart-Exam-Hall-Monitoring-LPC2148/
+Smart-Exam-Hall-Monitoring-LPC2148
 ├── README.md
-├── .gitignore                           # Ignores Keil build artifacts (*.o, *.crf, *.axf, *.hex)
-├── docs/
-│   ├── project_diagrams.html            # Interactive SVG/PNG generator for Block Diagram & Workflow
-│   └── images/
-│       ├── hardware_setup.jpg           # LPC2148 board & peripherals setup photo
-│       ├── system_block_diagram.png     # Hardware architecture block diagram
-│       ├── examhall_workflow.png        # Firmware finite state machine flowchart
-│       └── hardware_stepwise_output.png # Step-by-step LCD & 7-segment test results
 └── firmware/
     ├── project.uvproj                   # Keil µVision project file
     ├── Startup.s                        # ARM7 startup & PLL clock configuration
